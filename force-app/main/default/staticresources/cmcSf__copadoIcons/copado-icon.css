@@ -1,0 +1,1216 @@
+@font-face {
+  font-family: 'copado-icon';
+  src: url('fonts/copado-icon.eot?orgId=00D7Q000003QETj&jefh6k');
+  src: url('fonts/copado-icon.eot?orgId=00D7Q000003QETj&jefh6k#iefix') format('embedded-opentype'), url('fonts/copado-icon.ttf?orgId=00D7Q000003QETj&jefh6k') format('truetype'), url('fonts/copado-icon.woff?orgId=00D7Q000003QETj&jefh6k') format('woff'), url('fonts/copado-icon.svg?orgId=00D7Q000003QETj&jefh6k#copado-icon') format('svg');
+  font-weight: normal;
+  font-style: normal;
+  font-display: block;
+}
+
+i {
+  font-family: 'copado-icon' !important;
+  speak: never;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.EnvironmentSync:before {
+  content: "\ea2a";
+}
+
+.submit:before {
+  content: "\ea27";
+}
+
+.BitBucket2025:before {
+  content: "\ea28";
+}
+
+.Github2025:before {
+  content: "\ea29";
+}
+
+.ADO:before {
+  content: "\ea10";
+}
+
+.Jira:before {
+  content: "\ea11";
+}
+
+.Release:before {
+  content: "\ea12";
+}
+
+.Build:before {
+  content: "\ea13";
+}
+
+.CopadoExpert:before {
+  content: "\ea14";
+}
+
+.Operate:before {
+  content: "\ea15";
+}
+
+.Test:before {
+  content: "\ea16";
+}
+
+.Plan:before {
+  content: "\ea17";
+}
+
+.PaintBucket:before {
+  content: "\ea18";
+}
+
+.GitlabLogoSimple:before {
+  content: "\ea19";
+}
+
+.GithubLogo:before {
+  content: "\ea1a";
+}
+
+.CrownSimple:before {
+  content: "\ea1b";
+}
+
+.copado:before {
+  content: "\ea1c";
+}
+
+.LockSimple:before {
+  content: "\ea1d";
+}
+
+.LockSimpleOpen:before {
+  content: "\ea1e";
+}
+
+.UserFocus:before {
+  content: "\ea1f";
+}
+
+.CircleWavy:before {
+  content: "\ea20";
+}
+
+.UserGear:before {
+  content: "\ea21";
+}
+
+.UserMinus:before {
+  content: "\ea22";
+}
+
+.UserPlus:before {
+  content: "\ea23";
+}
+
+.QualityEngineer:before {
+  content: "\ea24";
+}
+
+.Developer:before {
+  content: "\ea25";
+}
+
+.ReleaseManager:before {
+  content: "\ea26";
+}
+
+.SolidEnvStatusInProgress:before {
+  content: "\ea03";
+}
+
+.SolidSecurityAndWarningsShieldCheck:before {
+  content: "\ea04";
+}
+
+.SolidSecurityAndWarningsWarningOctagon:before {
+  content: "\ea05";
+}
+
+.SolidCommunicationStar:before {
+  content: "\ea06";
+}
+
+.SolidMapsAndTravelFlag:before {
+  content: "\ea07";
+}
+
+.SolidSecurityAndWarningsWarning:before {
+  content: "\ea08";
+}
+
+.SolidSystemAndDevicesCheckCircle:before {
+  content: "\ea09";
+}
+
+.SolidMathAndFinanceXCircle:before {
+  content: "\ea0a";
+}
+
+.SolidMediaRecord:before {
+  content: "\ea0b";
+}
+
+.Advanced:before {
+  content: "\ea0c";
+}
+
+.automations:before {
+  content: "\ea0d";
+}
+
+.Backpromotion:before {
+  content: "\ea0e";
+}
+
+.Promotion:before {
+  content: "\ea0f";
+}
+
+.Activity:before {
+  content: "\e903";
+}
+
+.AddBookmarkSimple:before {
+  content: "\e904";
+}
+
+.ArrowArcLeft:before {
+  content: "\e905";
+}
+
+.ArrowArcRight:before {
+  content: "\e906";
+}
+
+.ArrowBendDoubleUpLeft:before {
+  content: "\e907";
+}
+
+.ArrowBendDoubleUpRight:before {
+  content: "\e908";
+}
+
+.ArrowBendDownLeft:before {
+  content: "\e909";
+}
+
+.ArrowBendDownRight:before {
+  content: "\e90a";
+}
+
+.ArrowBendLeftDown:before {
+  content: "\e90b";
+}
+
+.ArrowBendLeftUp:before {
+  content: "\e90c";
+}
+
+.ArrowBendRightDown:before {
+  content: "\e90d";
+}
+
+.ArrowBendRightUp:before {
+  content: "\e90e";
+}
+
+.ArrowBendUpLeft:before {
+  content: "\e90f";
+}
+
+.ArrowBendUpRight:before {
+  content: "\e910";
+}
+
+.ArrowClockwise:before {
+  content: "\e911";
+}
+
+.ArrowCounterClockwise:before {
+  content: "\e912";
+}
+
+.ArrowDown:before {
+  content: "\e913";
+}
+
+.ArrowDownRight:before {
+  content: "\e914";
+}
+
+.ArrowLeft:before {
+  content: "\e915";
+}
+
+.ArrowLineDown:before {
+  content: "\e916";
+}
+
+.ArrowLineLeft:before {
+  content: "\e917";
+}
+
+.ArrowLineRight:before {
+  content: "\e918";
+}
+
+.ArrowLineUp:before {
+  content: "\e919";
+}
+
+.ArrowRight:before {
+  content: "\e91a";
+}
+
+.ArrowSquareOut:before {
+  content: "\e92a";
+}
+
+.ArrowUp:before {
+  content: "\e92b";
+}
+
+.ArrowsClockwise:before {
+  content: "\e91b";
+}
+
+.ArrowsCounterClockwise:before {
+  content: "\e91c";
+}
+
+.ArrowsDownUp:before {
+  content: "\e91d";
+}
+
+.ArrowsHorizontal:before {
+  content: "\e91e";
+}
+
+.ArrowsIn:before {
+  content: "\e91f";
+}
+
+.ArrowsInLineHorizontal:before {
+  content: "\e920";
+}
+
+.ArrowsInLineVertical:before {
+  content: "\e921";
+}
+
+.ArrowsInSimple:before {
+  content: "\e922";
+}
+
+.ArrowsLeftRight:before {
+  content: "\e923";
+}
+
+.ArrowsOut:before {
+  content: "\e924";
+}
+
+.ArrowsOutCardinal:before {
+  content: "\e925";
+}
+
+.ArrowsOutLineHorizontal:before {
+  content: "\e927";
+}
+
+.ArrowsOutLineHorizontal-1:before {
+  content: "\e926";
+}
+
+.ArrowsOutLineVertical:before {
+  content: "\e928";
+}
+
+.ArrowsOutSimple:before {
+  content: "\e929";
+}
+
+.BellSimple:before {
+  content: "\e92c";
+}
+
+.BellSimpleRinging:before {
+  content: "\e92d";
+}
+
+.BellSimpleSlash:before {
+  content: "\e92e";
+}
+
+.Binoculars:before {
+  content: "\e92f";
+}
+
+.Book:before {
+  content: "\e930";
+}
+
+.BookOpen:before {
+  content: "\e933";
+}
+
+.BookmarkSimple:before {
+  content: "\e931";
+}
+
+.BookmarksSimple:before {
+  content: "\e932";
+}
+
+.BracketsCurly:before {
+  content: "\e934";
+}
+
+.BracketsSquare:before {
+  content: "\e935";
+}
+
+.Broom:before {
+  content: "\e900";
+}
+
+.Bug:before {
+  content: "\e936";
+}
+
+.Buildings:before {
+  content: "\e937";
+}
+
+.Calendar:before {
+  content: "\e938";
+}
+
+.CalendarCheck:before {
+  content: "\e939";
+}
+
+.CalendarPlus:before {
+  content: "\e93a";
+}
+
+.CalendarX:before {
+  content: "\e93b";
+}
+
+.CaretDoubleDown:before {
+  content: "\e93c";
+}
+
+.CaretDoubleLeft:before {
+  content: "\e93d";
+}
+
+.CaretDoubleRight:before {
+  content: "\e93e";
+}
+
+.CaretDoubleUp:before {
+  content: "\e93f";
+}
+
+.CaretDown:before {
+  content: "\e940";
+}
+
+.CaretLeft:before {
+  content: "\e941";
+}
+
+.CaretRight:before {
+  content: "\e942";
+}
+
+.CaretUp:before {
+  content: "\e943";
+}
+
+.ChartLine:before {
+  content: "\e944";
+}
+
+.ChartPie:before {
+  content: "\e945";
+}
+
+.ChatTeardropDots:before {
+  content: "\e946";
+}
+
+.Check:before {
+  content: "\e947";
+}
+
+.CheckCircle:before {
+  content: "\e948";
+}
+
+.Checks:before {
+  content: "\e949";
+}
+
+.Circle:before {
+  content: "\e94a";
+}
+
+.CircleDashed:before {
+  content: "\e94b";
+}
+
+.ClipboardText:before {
+  content: "\e94c";
+}
+
+.ClockClockwise:before {
+  content: "\e94d";
+}
+
+.ClockCounterClockwise:before {
+  content: "\e94e";
+}
+
+.Cloud:before {
+  content: "\e94f";
+}
+
+.CloudArrowDown:before {
+  content: "\e950";
+}
+
+.CloudArrowUp:before {
+  content: "\e951";
+}
+
+.Code:before {
+  content: "\e952";
+}
+
+.CodeSimple:before {
+  content: "\e953";
+}
+
+.CollapseSidebar:before {
+  content: "\e954";
+}
+
+.Columns:before {
+  content: "\e955";
+}
+
+.Command:before {
+  content: "\e956";
+}
+
+.Compass:before {
+  content: "\ea02";
+}
+
+.CopadoRobotAI:before {
+  content: "\e959";
+}
+
+.CopadoRobotAI-1:before {
+  content: "\e957";
+}
+
+.CopadoRobotAI-2:before {
+  content: "\e958";
+}
+
+.Copy:before {
+  content: "\e95a";
+}
+
+.CopySimple:before {
+  content: "\e95b";
+}
+
+.CornersIn:before {
+  content: "\e95c";
+}
+
+.CornersOut:before {
+  content: "\e95d";
+}
+
+.CrosshairSimple:before {
+  content: "\e95e";
+}
+
+.Cube:before {
+  content: "\e95f";
+}
+
+.CubePlus:before {
+  content: "\e960";
+}
+
+.CursorText:before {
+  content: "\e961";
+}
+
+.Database:before {
+  content: "\e962";
+}
+
+.Detective:before {
+  content: "\e963";
+}
+
+.Diamond:before {
+  content: "\e964";
+}
+
+.DiceFive:before {
+  content: "\e965";
+}
+
+.DotsSix:before {
+  content: "\e9f8";
+}
+
+.DotsSixVertical:before {
+  content: "\e9f7";
+}
+
+.DotsThreeRegular:before {
+  content: "\e966";
+}
+
+.DotsThreeRegularVertical:before {
+  content: "\e967";
+}
+
+.DownloadSimple:before {
+  content: "\e968";
+}
+
+.EnvelopeSimple:before {
+  content: "\e969";
+}
+
+.Eraser:before {
+  content: "\e96a";
+}
+
+.Expand:before {
+  content: "\e96b";
+}
+
+.ExpandSidebar:before {
+  content: "\e96c";
+}
+
+.Export:before {
+  content: "\e96d";
+}
+
+.Eye:before {
+  content: "\e96e";
+}
+
+.EyeClosed:before {
+  content: "\e96f";
+}
+
+.EyeSlash:before {
+  content: "\e971";
+}
+
+.Eyeglasses:before {
+  content: "\e970";
+}
+
+.Faders:before {
+  content: "\e972";
+}
+
+.FadersHorizontal:before {
+  content: "\e973";
+}
+
+.FastForwardCircle:before {
+  content: "\e974";
+}
+
+.File:before {
+  content: "\e975";
+}
+
+.FileArrowDown:before {
+  content: "\e976";
+}
+
+.FileCode:before {
+  content: "\e977";
+}
+
+.FileMinus:before {
+  content: "\e978";
+}
+
+.FilePlus:before {
+  content: "\e979";
+}
+
+.FileSearch:before {
+  content: "\e97b";
+}
+
+.Files:before {
+  content: "\e97a";
+}
+
+.Flag:before {
+  content: "\e97c";
+}
+
+.FlagBanner:before {
+  content: "\e97d";
+}
+
+.Flashlight:before {
+  content: "\e97e";
+}
+
+.Flask:before {
+  content: "\e97f";
+}
+
+.FloppyDisk:before {
+  content: "\e980";
+}
+
+.Folder:before {
+  content: "\e981";
+}
+
+.FolderSimple:before {
+  content: "\e983";
+}
+
+.FolderSimpleMinus:before {
+  content: "\e984";
+}
+
+.FolderSimplePlus:before {
+  content: "\e985";
+}
+
+.FolderSimpleStar:before {
+  content: "\e986";
+}
+
+.Folders:before {
+  content: "\e982";
+}
+
+.Funnel:before {
+  content: "\e987";
+}
+
+.Gear:before {
+  content: "\e988";
+}
+
+.GitBranch:before {
+  content: "\e989";
+}
+
+.GitCommit:before {
+  content: "\e98a";
+}
+
+.GitDiff:before {
+  content: "\e98b";
+}
+
+.GitFork:before {
+  content: "\e98c";
+}
+
+.GitMerge:before {
+  content: "\e98d";
+}
+
+.GitPullRequest:before {
+  content: "\e98e";
+}
+
+.GlobeSimple:before {
+  content: "\e98f";
+}
+
+.HourglassMedium:before {
+  content: "\e990";
+}
+
+.House:before {
+  content: "\e991";
+}
+
+.Info:before {
+  content: "\e992";
+}
+
+.Kanban:before {
+  content: "\e993";
+}
+
+.Key:before {
+  content: "\e994";
+}
+
+.Layout:before {
+  content: "\e995";
+}
+
+.Leaf:before {
+  content: "\e996";
+}
+
+.Lightbulb:before {
+  content: "\e997";
+}
+
+.Lightning:before {
+  content: "\e998";
+}
+
+.LineHorizontal:before {
+  content: "\e999";
+}
+
+.Link:before {
+  content: "\e99a";
+}
+
+.LinkBreak:before {
+  content: "\e99b";
+}
+
+.ListBullets:before {
+  content: "\e99c";
+}
+
+.ListChecks:before {
+  content: "\e99d";
+}
+
+.ListDashes:before {
+  content: "\e99e";
+}
+
+.ListPlus:before {
+  content: "\e99f";
+}
+
+.Lock:before {
+  content: "\e9a0";
+}
+
+.LockOpen:before {
+  content: "\e9a1";
+}
+
+.MagicWand:before {
+  content: "\e9a2";
+}
+
+.MagnifyingGlass:before {
+  content: "\e9a3";
+}
+
+.MagnifyingGlassMinus:before {
+  content: "\e9a4";
+}
+
+.MagnifyingGlassPlus:before {
+  content: "\e9a5";
+}
+
+.MapPin:before {
+  content: "\e9a6";
+}
+
+.MapTrifold:before {
+  content: "\e9a7";
+}
+
+.MarkerCircle:before {
+  content: "\e9a8";
+}
+
+.Medal:before {
+  content: "\e9a9";
+}
+
+.Minify:before {
+  content: "\e9aa";
+}
+
+.Minus:before {
+  content: "\e9ab";
+}
+
+.MinusCircle:before {
+  content: "\e9ac";
+}
+
+.Moon:before {
+  content: "\e9ad";
+}
+
+.MultipleCubes:before {
+  content: "\e9ae";
+}
+
+.NavigationArrow:before {
+  content: "\e9af";
+}
+
+.NoteBlank:before {
+  content: "\e9b0";
+}
+
+.Notification:before {
+  content: "\e9b1";
+}
+
+.Package:before {
+  content: "\e9b2";
+}
+
+.PaperPlaneTilt:before {
+  content: "\e9b4";
+}
+
+.PaperclipVertical:before {
+  content: "\e9b3";
+}
+
+.Password:before {
+  content: "\e9b5";
+}
+
+.Path:before {
+  content: "\e9b6";
+}
+
+.PauseCircle:before {
+  content: "\e9b7";
+}
+
+.PencilSimple:before {
+  content: "\e9b8";
+}
+
+.PencilSimpleLine:before {
+  content: "\e9b9";
+}
+
+.Plans:before {
+  content: "\e9ba";
+}
+
+.PlayCircle:before {
+  content: "\ea01";
+}
+
+.Plugs:before {
+  content: "\e9bb";
+}
+
+.PlugsConnected:before {
+  content: "\e9bc";
+}
+
+.Plus:before {
+  content: "\e9bd";
+}
+
+.PlusCircle:before {
+  content: "\e9be";
+}
+
+.Prohibit:before {
+  content: "\e9bf";
+}
+
+.PushPin:before {
+  content: "\e9c0";
+}
+
+.PushPinSlash:before {
+  content: "\e9c1";
+}
+
+.PuzzlePiece:before {
+  content: "\e9c2";
+}
+
+.Question:before {
+  content: "\e9c3";
+}
+
+.Queue:before {
+  content: "\e9c4";
+}
+
+.Record:before {
+  content: "\e902";
+}
+
+.RewindCircle:before {
+  content: "\e9c5";
+}
+
+.Robot:before {
+  content: "\e9c6";
+}
+
+.Rocket:before {
+  content: "\e9c7";
+}
+
+.RocketLaunch:before {
+  content: "\e9c8";
+}
+
+.Runs:before {
+  content: "\e9c9";
+}
+
+.Scan:before {
+  content: "\e9ca";
+}
+
+.SelectionAll:before {
+  content: "\e9cb";
+}
+
+.Share:before {
+  content: "\e9cc";
+}
+
+.ShareNetwork:before {
+  content: "\e9cd";
+}
+
+.Shield:before {
+  content: "\e9ce";
+}
+
+.ShieldCheck:before {
+  content: "\e9cf";
+}
+
+.ShieldSlash:before {
+  content: "\e9d0";
+}
+
+.SignIn:before {
+  content: "\e9d1";
+}
+
+.SignOut:before {
+  content: "\e9d2";
+}
+
+.Signpost:before {
+  content: "\e9d3";
+}
+
+.SingleStack:before {
+  content: "\e9d4";
+}
+
+.SkipBackCircle:before {
+  content: "\ea00";
+}
+
+.SkipForwardCircle:before {
+  content: "\e9ff";
+}
+
+.Sliders:before {
+  content: "\e9d5";
+}
+
+.Sparkle:before {
+  content: "\e9d6";
+}
+
+.Spinner:before {
+  content: "\e9d7";
+}
+
+.SpinnerGap:before {
+  content: "\e9d8";
+}
+
+.Stack:before {
+  content: "\e9d9";
+}
+
+.StackSimple:before {
+  content: "\e9da";
+}
+
+.StackSimplePlus:before {
+  content: "\e9db";
+}
+
+.Star:before {
+  content: "\e9dc";
+}
+
+.StarFour:before {
+  content: "\e9dd";
+}
+
+.StopCircle:before {
+  content: "\e9fe";
+}
+
+.Strategy:before {
+  content: "\e9de";
+}
+
+.Student:before {
+  content: "\e9df";
+}
+
+.Suitcase:before {
+  content: "\e9e0";
+}
+
+.Swap:before {
+  content: "\e9e1";
+}
+
+.Target:before {
+  content: "\e9e2";
+}
+
+.Terminal:before {
+  content: "\e9e3";
+}
+
+.TerminalWindow:before {
+  content: "\e9e4";
+}
+
+.TrafficCone:before {
+  content: "\e9e5";
+}
+
+.TrafficSignal:before {
+  content: "\e9e6";
+}
+
+.Trash:before {
+  content: "\e9e7";
+}
+
+.TreeStructure:before {
+  content: "\e9e8";
+}
+
+.TrendDown:before {
+  content: "\e9e9";
+}
+
+.TrendUp:before {
+  content: "\e9ea";
+}
+
+.Trophy:before {
+  content: "\e9eb";
+}
+
+.UploadSimple:before {
+  content: "\e9ec";
+}
+
+.User:before {
+  content: "\e9f9";
+}
+
+.UserCircle:before {
+  content: "\e9ed";
+}
+
+.UserCircleCheck:before {
+  content: "\e901";
+}
+
+.UserCircleGear:before {
+  content: "\e9fd";
+}
+
+.UserCircleMinus:before {
+  content: "\e9fc";
+}
+
+.UserCirclePlus:before {
+  content: "\e9fb";
+}
+
+.Users:before {
+  content: "\e9fa";
+}
+
+.UsersThree:before {
+  content: "\e9ee";
+}
+
+.VideoCamera:before {
+  content: "\e9ef";
+}
+
+.Warning:before {
+  content: "\e9f0";
+}
+
+.WarningCircle:before {
+  content: "\e9f1";
+}
+
+.WarningOctagon:before {
+  content: "\e9f2";
+}
+
+.Watch:before {
+  content: "\e9f6";
+}
+
+.Wrench:before {
+  content: "\e9f3";
+}
+
+.X:before {
+  content: "\e9f4";
+}
+
+.XCircle:before {
+  content: "\e9f5";
+}
