@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataKitObjectTemplate xmlns="http://soap.sforce.com/2006/04/metadata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+    <developerName xsi:nil="true"/>
+    <entityPayload>{&quot;devName&quot;:&quot;SalesforceDotCom_Home&quot;,&quot;masterLabel&quot;:&quot;Salesforce Connector BIZ GROWTH MANAGEMNET CONSULTANCY LLC Home&quot;,&quot;dataConnectorType&quot;:&quot;SalesforceDotCom&quot;,&quot;extRecordId&quot;:&quot;00Daj00001EFisz&quot;,&quot;alias&quot;:&quot;Home&quot;,&quot;dsTenantDevName&quot;:&quot;SalesforceDotCom_Home&quot;,&quot;dsTenantMasterLabel&quot;:&quot;BIZ GROWTH MANAGEMNET CONSULTANCY LLC&quot;,&quot;dsTenantExtRecordId&quot;:&quot;core/prod/00Daj00001EFiszEAD&quot;}</entityPayload>
+    <masterLabel>Salesforce Connector BIZ GROWTH MANAGEMNET CONSULTANCY LLC Home</masterLabel>
+    <parentDataPackageKitDefinitionName xsi:nil="true"/>
+    <sourceObject>0hMaj000003QcO5EAK</sourceObject>
+    <sourceObjectType>InternalDataConnector</sourceObjectType>
+    <templateVersion>1</templateVersion>
+</DataKitObjectTemplate>
